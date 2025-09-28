@@ -1,0 +1,18 @@
+{
+  "books": [
+    {
+      "id": "1",
+      "title": "Giữa một vạn người",
+      "author": "Phùng Khánh Linh",
+      "year": 2025,
+      "category": "Novel"
+    },
+    {
+      "id": "2",
+      "title": "Yesteryear",
+      "author": "Phùng Khánh Linh",
+      "year": 2019,
+      "category": "Romance"
+    }
+  ]
+}
